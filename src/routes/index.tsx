@@ -14,8 +14,9 @@ const title = "Serena Estética — Estética facial e corporal com avaliação 
 const description =
   "Limpeza de pele, revitalização facial, massagem e cuidados corporais com avaliação individual e protocolos personalizados. Agende sua avaliação pelo WhatsApp.";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const siteUrl = "https://serena-glow-appointments.vercel.app/";
+const ogImage = `${siteUrl}og-image.jpg`;
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -24,9 +25,20 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: siteUrl },
+      { property: "og:image", content: ogImage },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Serena Estética: cuidar de si pode ser sereno" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
+      { name: "twitter:image", content: ogImage },
+    ],
+    links: [
+      { rel: "canonical", href: siteUrl },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
     scripts: [
       {
