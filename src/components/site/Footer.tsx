@@ -66,10 +66,10 @@ export function Footer() {
       <div className="border-t border-sage-deep-foreground/12">
         <div className="container-serene flex flex-col gap-3 pt-7 pb-24 text-xs sm:pb-7 text-sage-deep-foreground/65 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {year} {site.name}. Marca fictícia — projeto demonstrativo de portfólio.
+            © {year} {site.name}. Todos os direitos reservados.
           </p>
           <p>
-            Dados de contato ilustrativos · Concebido por{" "}
+            Concebido por{" "}
             <span className="font-semibold text-sage-deep-foreground/85">{site.agency.name}</span>
           </p>
         </div>
