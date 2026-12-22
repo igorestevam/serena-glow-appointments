@@ -68,8 +68,9 @@ export function Treatments() {
           />
         </div>
 
+        {/* `relative` mantém os textos sr-only dos cartões presos à lista rolável; sem ele, alargam a página no celular. */}
         <ul
-          className="-mx-5 mt-14 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 md:mx-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-14 md:overflow-visible md:px-0 lg:grid-cols-4 lg:gap-x-7"
+          className="relative -mx-5 mt-14 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 md:mx-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-14 md:overflow-visible md:px-0 lg:grid-cols-4 lg:gap-x-7"
           aria-label="Lista de tratamentos"
         >
           {treatments.map((t, i) => (
