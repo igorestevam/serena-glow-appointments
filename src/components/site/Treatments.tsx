@@ -68,9 +68,10 @@ export function Treatments() {
           />
         </div>
 
-        {/* `relative` mantém os textos sr-only dos cartões presos à lista rolável; sem ele, alargam a página no celular. */}
+        {/* `relative` mantém os textos sr-only dos cartões presos à lista rolável; sem ele, alargam a página no celular.
+            `overflow-y-hidden` e `pb-5` impedem a lista de rolar também na vertical: o <Reveal> desloca os cartões 18px. */}
         <ul
-          className="relative -mx-5 mt-14 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 md:mx-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-14 md:overflow-visible md:px-0 lg:grid-cols-4 lg:gap-x-7"
+          className="relative -mx-5 mt-14 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto overflow-y-hidden px-5 pb-5 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 md:mx-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-14 md:overflow-visible md:px-0 md:pb-4 lg:grid-cols-4 lg:gap-x-7"
           aria-label="Lista de tratamentos"
         >
           {treatments.map((t, i) => (
@@ -81,7 +82,7 @@ export function Treatments() {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-center text-xs text-muted-foreground md:hidden" aria-hidden="true">
+        <p className="mt-3 text-center text-xs text-muted-foreground md:hidden" aria-hidden="true">
           Deslize para ver mais →
         </p>
       </div>
